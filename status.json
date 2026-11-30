@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-30T10:37:44.263788+00:00",
-  "last_change": "Modifica rilevata",
+  "checked_at": "2026-11-30T23:43:05.068509+00:00",
+  "last_change": "Rilevata una modifica ai riferimenti del calendario",
   "items": [
     {
       "title": "Elezioni",
@@ -27,12 +27,12 @@
       "url": "https://www.unifg.it/sites/default/files/2026-11/tfa-sostegno-2026-calendario-primaria-18nov.pdf"
     },
     {
-      "title": "Calendario Scuola secondaria 1° grado (aggiornato 24 novembre)",
-      "url": "https://www.unifg.it/sites/default/files/2026-11/tfa-sostegno-2026-idonei-calendario-secondaria-1grado-24nov.pdf"
+      "title": "Calendario Scuola secondaria 1° grado (aggiornato 30 novembre)",
+      "url": "https://www.unifg.it/sites/default/files/2026-11/tfa-sostegno-2026-idonei-calendario-secondaria-1grado-30nov.pdf"
     },
     {
-      "title": "Calendario Scuola secondaria 2° grado (aggiornato 26 novembre)",
-      "url": "https://www.unifg.it/sites/default/files/2026-11/tfa-sostegno-2026-idonei-calendario-secondaria-2grado-26nov.pdf"
+      "title": "Calendario Scuola secondaria 2° grado (aggiornato 30 novembre)",
+      "url": "https://www.unifg.it/sites/default/files/2026-11/tfa-sostegno-2026-idonei-calendario-secondaria-2grado-30nov.pdf"
     }
   ]
 }
